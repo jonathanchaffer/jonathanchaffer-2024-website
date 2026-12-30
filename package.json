@@ -50,6 +50,9 @@
   "overrides": {
     "@vercel/static-config": {
       "ajv": "^8.18.0"
+    },
+    "htmlparser2": {
+      "domutils": "~4.1.0"
     }
   },
   "engines": {
